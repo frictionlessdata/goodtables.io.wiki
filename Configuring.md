@@ -1,5 +1,3 @@
-# Configuring
-
 You can configure goodtables.io via a `.goodtables.yml` file in the root directory. For example, you can define:
 
 * Which files goodtables should validate
@@ -7,7 +5,7 @@ You can configure goodtables.io via a `.goodtables.yml` file in the root directo
 * What delimiter your CSV file uses (e.g. `;`)
 * Which validation checks should be executed
 
-## Defining the files to validate
+# Defining the files to validate
 
 By default goodtables validates all files with extension CSV, ODS, XLS, or XLSX, and all files named `datapackage.json`.
 
@@ -39,7 +37,7 @@ You can also configure how the file is loaded using the options:
 | skip_rows | Either the number of rows to skip, or an array of strings (e.g. `#`, `//`, ...). Rows that begin with any of the strings will be ignored. |
 
 
-## Validating data packages
+# Validating data packages
 
 By default goodtables validates all files named `datapackage.json`.
 
@@ -51,7 +49,7 @@ datapackages:
   - report2/datapackage.json
 ```
 
-## Validating CSV files with custom dialects
+# Validating CSV files with custom dialects
 
 You can configure how the CSV file is loaded by adding one of the following options on `.goodtables.yml`:
 
@@ -67,7 +65,7 @@ files:
 
 The entire list of options can be found on https://docs.python.org/3.6/library/csv.html#csv-fmt-params.
 
-## Defining the spreadsheet page to validate
+# Defining the spreadsheet page to validate
 
 By default goodtables validates the first sheet of a spreadsheet.
 
@@ -79,7 +77,7 @@ files:
     sheet: 3
 ```
 
-## Inferring schema
+# Inferring schema
 
 By default goodtables does not infer the data schema. You can enable inferring in `.goodtables.yml`:
 
